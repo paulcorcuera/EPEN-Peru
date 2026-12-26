@@ -1,0 +1,6 @@
+year,url,path,sha256,extract
+2022,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/790-Modulo76.zip,archives/epen2022_CSV.zip,ee64092dcf3d144ddc3a76f5d26af6717dececa2c2bc4a429e42e99157e9e9d2,2022
+2023,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/STATA/874-Modulo76.zip,archives/epen2023.zip,c96b1a278204feaaae5f42dbfd551bfa2d4b02c998f2d1c76a82f47fe724d31d,2023
+2024,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/STATA/935-Modulo76.zip,archives/epen2024.zip,98b7f727c4d543f14c0e16e75c8800a0b30b7cc402d13136508b208338d9a712,2024
+2025,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/STATA/1001-Modulo76.zip,archives/epen2025.zip,981a2a5908764814e886a0e5c7faca4e6df6e925bc6df52554c1dbc2396a1252,2025
+2026,https://proyectos.inei.gob.pe/iinei/srienaho/descarga/STATA/1043-Modulo76.zip,archives/epen2026.zip,afd3128b278494369cb6052abf8340a6a79427e2bea8fe2153014f667cd49962,2026T2
